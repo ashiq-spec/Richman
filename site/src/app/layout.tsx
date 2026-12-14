@@ -77,6 +77,8 @@ export const metadata: Metadata = {
   other: {
     "geo.region": "IN-TN",
     "geo.placename": "Chennai",
+    "business-profile-verification":
+      "WvQFvinnnLc0HYCeYy0RKwyEnRsLFknq4dsYXOEiDKI",
   },
 };
 
